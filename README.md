@@ -1,16 +1,34 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**TirupatiNaidu08/TirupatiNaidu08** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Tirupati Naidu
 
-Here are some ideas to get you started:
+**Project Builder · AI-Assisted Development · Practical Tools**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Building and refining useful digital projects with a focus on clear results and approachable documentation.
+
+</div>
+
+## Featured project
+
+### [WebCheck](https://github.com/TirupatiNaidu08/WebCheck)
+
+A Python-based website diagnostics project that brings website information together in one tool.
+
+- **Focus:** Practical tooling and clear reporting
+- **Technology:** Python
+- **Explore:** [View the repository](https://github.com/TirupatiNaidu08/WebCheck)
+
+## What I’m focused on
+
+- Turning ideas into working projects
+- Exploring AI-assisted development workflows
+- Improving project documentation and usability
+- Learning through hands-on experimentation
+
+---
+
+<div align="center">
+
+Thanks for visiting my profile.
+
+</div>
